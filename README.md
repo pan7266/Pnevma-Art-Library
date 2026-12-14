@@ -34,7 +34,7 @@ installer's SHA-256 checksum. The Windows installers are unsigned.
 
 The policies are available in English and Greek.
 
-[Privacy Policy](legal/privacy.md) · [Terms of Service](legal/terms.md) · [Refund Policy](legal/refunds.md)
+[Privacy Policy](legal/privacy.md) · [Terms of Service](legal/terms.md) · [Refund Policy](legal/refunds.md) · [Unsubscribe from marketing](legal/unsubscribe.md)
 
 ## What is next
 

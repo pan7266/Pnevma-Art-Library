@@ -1,0 +1,6 @@
+title: Pnevma Tools
+url: https://pnevmatools.gr
+markdown: kramdown
+exclude:
+  - README.md
+  - LICENSE

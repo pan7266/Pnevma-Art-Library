@@ -1,6 +1,14 @@
+---
+title: Art Library Refund Policy
+layout: policy
+permalink: /art-library/refunds/
+---
+
 # Pnevma Art Library Refund Policy · Πολιτική Επιστροφών Χρημάτων
 
-[English](#english) · [Ελληνικά](#ελληνικά)
+[English](#en) · [Ελληνικά](#el)
+
+<div id="en" lang="en" markdown="1">
 
 ## English
 
@@ -22,6 +30,10 @@ When a refund is due after withdrawal, we reimburse without undue delay and with
 
 Contact us if access you paid for was unavailable, faulty or charged twice. When consumer law applies, you may be entitled to have access supplied or brought into conformity and, in the circumstances provided by law, to a price reduction or termination with a refund. These rights also apply after the withdrawal period where the law provides. [EU Digital Content and Digital Services Directive](https://eur-lex.europa.eu/eli/dir/2019/770/oj/eng)
 
+</div>
+
+<div id="el" lang="el" markdown="1">
+
 ## Ελληνικά
 
 Ισχύει από 14 Δεκεμβρίου 2026
@@ -41,3 +53,5 @@ Contact us if access you paid for was unavailable, faulty or charged twice. When
 ### Προβλήματα παροχής ή χρέωσης
 
 Επικοινωνήστε μαζί μας αν η πρόσβαση που πληρώσατε δεν παρασχέθηκε, δεν λειτουργεί όπως προβλέπεται ή χρεώθηκε δύο φορές. Όταν εφαρμόζεται η νομοθεσία για την προστασία του καταναλωτή, μπορεί να δικαιούστε παροχή ή αποκατάσταση της συμμόρφωσης και, στις περιπτώσεις που ορίζει ο νόμος, μείωση του τιμήματος ή λύση της σύμβασης με επιστροφή χρημάτων. Τα δικαιώματα αυτά ισχύουν και μετά την περίοδο υπαναχώρησης όπου προβλέπεται από τον νόμο. [Οδηγία για το ψηφιακό περιεχόμενο και τις ψηφιακές υπηρεσίες](https://eur-lex.europa.eu/eli/dir/2019/770/oj/ell)
+
+</div>

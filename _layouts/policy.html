@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>{{ page.title | escape }} · Pnevma Tools</title>
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/assets/policies.css' | relative_url }}">
+</head>
+<body>
+  <header class="site"><a href="{{ '/art-library/' | relative_url }}">Pnevma Art Library</a></header>
+  <main>
+    {{ content }}
+  </main>
+  <footer>
+    <nav aria-label="Art Library policies">
+      <a href="{{ '/art-library/privacy/' | relative_url }}">Privacy</a>
+      <a href="{{ '/art-library/terms/' | relative_url }}">Terms</a>
+      <a href="{{ '/art-library/refunds/' | relative_url }}">Refunds</a>
+      <a href="{{ '/art-library/unsubscribe/' | relative_url }}">Unsubscribe</a>
+    </nav>
+  </footer>
+</body>
+</html>
