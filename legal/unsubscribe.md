@@ -16,7 +16,7 @@ Use the email link to request removal from Art Library promotional email. Send t
 
 [Email an unsubscribe request](mailto:sales@pnevmagifts.gr?subject=Unsubscribe%20from%20Art%20Library%20marketing)
 
-Your account and license stay active and you can still receive essential service messages. [Privacy Policy](https://pnevmatools.gr/art-library/privacy/#en)
+The request covers promotional emails. We use account and licensing emails to deliver the service. [Privacy Policy](https://pnevmatools.gr/art-library/privacy/#en)
 
 </div>
 
@@ -28,6 +28,6 @@ Your account and license stay active and you can still receive essential service
 
 [Αποστολή αιτήματος διαγραφής με email](mailto:sales@pnevmagifts.gr?subject=Unsubscribe%20from%20Art%20Library%20marketing)
 
-Ο λογαριασμός και η άδειά σας παραμένουν ενεργά και μπορείτε να λαμβάνετε τα απαραίτητα μηνύματα σχετικά με την υπηρεσία. [Πολιτική Απορρήτου](https://pnevmatools.gr/art-library/privacy/#el)
+Το αίτημα αφορά τα προωθητικά email. Χρησιμοποιούμε τα email του λογαριασμού και της άδειας για την παροχή της υπηρεσίας. [Πολιτική Απορρήτου](https://pnevmatools.gr/art-library/privacy/#el)
 
 </div>

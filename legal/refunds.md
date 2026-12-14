@@ -18,6 +18,10 @@ Effective 14 December 2026
 
 Downloading the Windows installer and requesting access are free. If you arranged a separate paid license with Pnevma, have your order or invoice reference ready and email [sales@pnevmagifts.gr](mailto:sales@pnevmagifts.gr). You can also write to Πνευματικού Αναστασία (Pnevma), 7 Kountouriotou, Keratsini 187 56, Greece.
 
+### Stop a renewal
+
+If your separate paid order renews, give us your order reference so we can stop future renewals and confirm when access ends. [Email a cancellation request](mailto:sales@pnevmagifts.gr?subject=Cancel%20my%20Art%20Library%20renewal)
+
 ### Consumer withdrawal
 
 If you are a consumer buying a license at a distance, you normally have 14 days from the date you conclude the contract to withdraw without giving a reason. To exercise that right, send us a clear statement within the applicable period. For example, write “I withdraw from my Art Library license order” and include your name and the order reference or date so we can identify it.
@@ -41,6 +45,10 @@ Contact us if access you paid for was unavailable, faulty or charged twice. When
 ### Λήψεις και παραγγελίες με πληρωμή
 
 Η λήψη του αρχείου εγκατάστασης και το αίτημα πρόσβασης είναι δωρεάν. Αν συμφωνήσατε χωριστή αγορά άδειας με το Pnevma, στείλτε μήνυμα στο [sales@pnevmagifts.gr](mailto:sales@pnevmagifts.gr) έχοντας διαθέσιμα τα στοιχεία της παραγγελίας ή του παραστατικού. Μπορείτε επίσης να γράψετε στην Πνευματικού Αναστασία (Pnevma), Κουντουριώτου 7, Κερατσίνι 187 56.
+
+### Διακοπή ανανέωσης
+
+Αν η χωριστή παραγγελία σας ανανεώνεται, δώστε μας τον αριθμό παραγγελίας για να διακόψουμε τις μελλοντικές ανανεώσεις και να επιβεβαιώσουμε πότε λήγει η πρόσβασή σας. [Αποστολή αιτήματος διακοπής ανανέωσης](mailto:sales@pnevmagifts.gr?subject=Cancel%20my%20Art%20Library%20renewal)
 
 ### Υπαναχώρηση καταναλωτή
 

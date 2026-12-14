@@ -32,9 +32,9 @@ installer's SHA-256 checksum. The Windows installers are unsigned.
 
 ## Policies
 
-The policies are available in English and Greek.
+The policies are available on Pnevma Tools in English and Greek.
 
-[Privacy Policy](legal/privacy.md) · [Terms of Service](legal/terms.md) · [Refund Policy](legal/refunds.md) · [Unsubscribe from marketing](legal/unsubscribe.md)
+[Privacy Policy](https://pnevmatools.gr/art-library/privacy/) · [Terms of Service](https://pnevmatools.gr/art-library/terms/) · [Refund Policy](https://pnevmatools.gr/art-library/refunds/) · [Unsubscribe from marketing](https://pnevmatools.gr/art-library/unsubscribe/)
 
 ## What is next
 
