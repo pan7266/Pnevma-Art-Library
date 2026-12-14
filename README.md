@@ -30,6 +30,12 @@ and license. Compatibility qualification is ongoing.
 An Art Library license is required for activation. Each release lists the
 installer's SHA-256 checksum. The Windows installers are unsigned.
 
+## Policies
+
+The policies are available in English and Greek.
+
+[Privacy Policy](legal/privacy.md) · [Terms of Service](legal/terms.md) · [Refund Policy](legal/refunds.md)
+
 ## What is next
 
 - Trusted publisher signing for Windows installers.
